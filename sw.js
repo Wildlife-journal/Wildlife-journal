@@ -1,5 +1,5 @@
-const CACHE='wildlife-journal-v30';
-const SHELL=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png'];
+const CACHE='wildlife-journal-v31';
+const SHELL=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable-512.png'];
 const REMOTE=['static.inaturalist.org','fonts.googleapis.com','fonts.gstatic.com'];
 
 self.addEventListener('install',e=>{
